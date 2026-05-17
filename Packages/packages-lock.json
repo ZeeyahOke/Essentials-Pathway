@@ -136,13 +136,6 @@
       },
       "url": "https://packages.unity.com"
     },
-    "com.unity.collab-proxy": {
-      "version": "2.12.4",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://packages.unity.com"
-    },
     "com.unity.collections": {
       "version": "6.4.0",
       "depth": 1,
@@ -185,13 +178,12 @@
       }
     },
     "com.unity.inputsystem": {
-      "version": "1.19.0",
+      "version": "file:com.unity.inputsystem",
       "depth": 0,
-      "source": "registry",
+      "source": "embedded",
       "dependencies": {
         "com.unity.modules.uielements": "1.0.0"
-      },
-      "url": "https://packages.unity.com"
+      }
     },
     "com.unity.learn.iet-framework": {
       "version": "5.0.3",
